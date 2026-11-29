@@ -18,6 +18,14 @@ I built the engine, MCP server, CLI, TypeScript SDK, saved-revision workflow, an
 
 A hosted beta relaunch is in progress, with general availability planned soon. I am working toward inclusion in the official Claude Code and Codex plugin libraries.
 
+### [construkt](https://github.com/instruktlabs/construkt)
+
+An **MIT-licensed MCP server that tells a coding agent where it is running**. Available on npm as **[`@instruktlabs/construkt`](https://www.npmjs.com/package/@instruktlabs/construkt)** under **Instrukt Labs**.
+
+One `orient` call returns the machine, how busy it is, the other machines and storage it can reach over ssh and rclone, who it works for and the local time, in the same shape in Claude Code, Codex, Cursor, OpenCode and other harnesses. Inside a container it reports the container's CPU and memory limits, not the host's, and it recognizes cloud-agent sandboxes.
+
+Built in TypeScript on the official MCP SDK as one dependency-free file for Node and Bun. It answers in about 0.2 s and is tested on Windows, Linux and macOS. [Install](https://github.com/instruktlabs/construkt#install-into-a-harness) · [What each harness showed](https://github.com/instruktlabs/construkt/blob/main/docs/harness-matrix.md)
+
 ### [Sheepdog Sim](https://github.com/matthew-kissinger/sds)
 
 A browser game about guiding 25, 75 or 200 sheep into their pen. Play solo or invite friends for co-op or shared-flock competition with two to four players. Built with TypeScript, React and Three.js, with WebGPU and WebGL2 rendering. **AGPL-3.0-or-later.** [Play Sheepdog Sim](https://sheepdogsim.com/).
