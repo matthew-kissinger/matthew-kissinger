@@ -2,7 +2,7 @@
 
 **Software engineer building developer tools, AI systems, and interactive software.**
 
-I work in Python and TypeScript, from agent infrastructure and backend services to browser interfaces, real-time graphics, and simulation. My professional work includes production AI systems for Electrify America and earlier work in financial verification and federal healthcare modernization.
+I work in Python and TypeScript, from agent infrastructure and backend services to browser interfaces, real-time graphics, and simulation. I previously built production AI systems for Electrify America. My earlier work covered financial verification and federal healthcare modernization.
 
 **Open to engineering roles and contract projects.** [matt@instruktlabs.com](mailto:matt@instruktlabs.com)  /  [Instrukt Labs](https://instruktlabs.com/)
 
