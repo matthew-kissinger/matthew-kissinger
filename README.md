@@ -30,13 +30,13 @@ Built in TypeScript on the official MCP SDK as one dependency-free file for Node
 
 A browser game about guiding 25, 75 or 200 sheep into their pen. Play solo or invite friends for co-op or shared-flock competition with two to four players. Built with TypeScript, React and Three.js, with WebGPU and WebGL2 rendering. **AGPL-3.0-or-later.** [Play Sheepdog Sim](https://sheepdogsim.com/).
 
-**18,700+ player profiles** and **2,800+ saved timed finishes** as of December 7, 2026. Since playtime tracking began in late November, the game has recorded **187+ hours of active play** and an estimated **3,900 runs that ended without a completion**.
+**22,600+ player profiles** and **3,900+ saved timed finishes** as of December 11, 2026. Since playtime tracking began in late November, the game has recorded **333+ hours of active play** and an estimated **6,800 runs that ended without a completion**.
 
 ### [Ski Sim](https://skisim.app/)
 
 My browser skiing game has 12 trails, freestyle tricks and rails, online time and freestyle rankings, and multiplayer. Built with TypeScript, React Three Fiber, and Three.js, with Cloudflare Pages Functions and D1 for rankings.
 
-**6,900+ player profiles** and **15,700+ accepted online runs** as of December 7, 2026. Since playtime tracking began in late November, the game has recorded **687+ hours of active play**, including practice and free skiing. Run-end reports captured **316+ hours across 29,200+ ticketed runs without a saved finish**.
+**9,400+ player profiles** and **25,200+ accepted online runs** as of December 11, 2026. Since playtime tracking began in late November, the game has recorded **1,375+ hours of active play**, including practice and free skiing. Run-end reports captured **637+ hours across 61,600+ ticketed runs without a saved finish**.
 
 ### [Three.js Field Grass](https://github.com/matthew-kissinger/threejs-field-grass)
 
