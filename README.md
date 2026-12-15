@@ -8,9 +8,15 @@ I work in Python and TypeScript, from agent infrastructure and backend services 
 
 ## Selected work
 
+### [Greenware](https://github.com/instruktlabs/greenware)
+
+I built **Greenware** as the successor to Kiln. You or your coding agent can write a 3D asset in Python and keep revising it after it reaches a game. In the [bench example](https://github.com/instruktlabs/greenware#build-a-bench), changing one number moves the supports, collision shapes and sitting points together.
+
+I still update Kiln, but most of my 3D tooling work now goes into Greenware. [Explore the gallery](https://greenware.dev/) · [Install from PyPI](https://pypi.org/project/greenware/) · [Choose an engine](https://github.com/instruktlabs/greenware/blob/main/docs/installation.md#editors-on-each-system)
+
 ### [Kiln](https://github.com/instruktlabs/kiln)
 
-An **MIT-licensed, open-source procedural 3D engine for coding agents**, actively developed in the [public GitHub repository](https://github.com/instruktlabs/kiln). Available on npm as **[`@instruktlabs/kiln`](https://www.npmjs.com/package/@instruktlabs/kiln)** under **Instrukt Labs**. [Explore KilnStudio.tools](https://kilnstudio.tools/).
+An **MIT-licensed, open-source procedural 3D engine for coding agents**. Available on npm as **[`@instruktlabs/kiln`](https://www.npmjs.com/package/@instruktlabs/kiln)** under **Instrukt Labs**. [Explore KilnStudio.tools](https://kilnstudio.tools/).
 
 Your agent writes JavaScript; Kiln runs it, returns rendered views and structural checks, and preserves the source for revision. Export a GLB and keep an editable asset rather than just its final mesh.
 
