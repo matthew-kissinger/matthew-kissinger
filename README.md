@@ -10,9 +10,9 @@ I work in Python and TypeScript, from agent infrastructure and backend services 
 
 ### [Greenware](https://github.com/instruktlabs/greenware)
 
-I built **Greenware** as the successor to Kiln. You or your coding agent can write a 3D asset in Python and keep revising it after it reaches a game. In the [bench example](https://github.com/instruktlabs/greenware#build-a-bench), changing one number moves the supports, collision shapes and sitting points together.
+I built **Greenware** as the successor to Kiln. You or your coding agent can write a 3D asset in Python and keep revising it after it reaches a game.
 
-I still update Kiln, but most of my 3D tooling work now goes into Greenware. [Explore the gallery](https://greenware.dev/) · [Install from PyPI](https://pypi.org/project/greenware/) · [Choose an engine](https://github.com/instruktlabs/greenware/blob/main/docs/installation.md#editors-on-each-system)
+I still update Kiln, but most of my 3D tooling work now goes into Greenware. [Try Greenware](https://greenware.dev/) · [Install from PyPI](https://pypi.org/project/greenware/) · [Choose an engine](https://github.com/instruktlabs/greenware/blob/main/docs/installation.md#editors-on-each-system)
 
 ### [Kiln](https://github.com/instruktlabs/kiln)
 
