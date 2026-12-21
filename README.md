@@ -1,71 +1,48 @@
 # Matthew Kissinger
 
-**Software engineer building developer tools, AI systems, and interactive software.**
+**Support & integrations engineer. Agent workflows, MCP, APIs, Python, TypeScript.**
 
-I work in Python and TypeScript, from agent infrastructure and backend services to browser interfaces, real-time graphics, and simulation. I previously built production AI systems for Electrify America. My earlier work covered financial verification and federal healthcare modernization.
+At Electrify America I handled most of the support team's cases while building the tools behind it: MCP servers for Salesforce, Snowflake, Atlassian and Amplitude, a classifier covering 25 case types, and an internal AI agent platform on AWS. [Read the case study](https://mkos.instruktlabs.com/work/studies/ea)
 
-**Open to engineering roles and contract projects.** [matt@instruktlabs.com](mailto:matt@instruktlabs.com)  /  [Instrukt Labs](https://instruktlabs.com/)
+Independently, I make and maintain open-source tools for coding agents.
 
-## Selected work
+**Open to remote roles in support engineering, integrations, developer experience and agent experience, and to contract work.** [matt@instruktlabs.com](mailto:matt@instruktlabs.com)  /  [LinkedIn](https://www.linkedin.com/in/matthew-kissinger-a4b20313a/)  /  [Instrukt Labs](https://instruktlabs.com/)
+
+## Tools for coding agents
 
 ### [Greenware](https://github.com/instruktlabs/greenware)
 
-I built **Greenware** as the successor to Kiln. You or your coding agent can write a 3D asset in Python and keep revising it after it reaches a game.
+What I'm building now, and the successor to Kiln. Write a game asset in Python, change one dimension, and the parts that depend on it move too. MCP server, agent skills, and importers for Unreal, Unity, Godot, Blender, Roblox Studio and three.js. **Apache-2.0 core.**
 
-I still update Kiln, but most of my 3D tooling work now goes into Greenware. [Try Greenware](https://greenware.dev/) · [Install from PyPI](https://pypi.org/project/greenware/) · [Choose an engine](https://github.com/instruktlabs/greenware/blob/main/docs/installation.md#editors-on-each-system)
+[Try it](https://greenware.dev/) · [PyPI](https://pypi.org/project/greenware/)
 
 ### [Kiln](https://github.com/instruktlabs/kiln)
 
-An **MIT-licensed, open-source procedural 3D engine for coding agents**. Available on npm as **[`@instruktlabs/kiln`](https://www.npmjs.com/package/@instruktlabs/kiln)** under **Instrukt Labs**. [Explore KilnStudio.tools](https://kilnstudio.tools/).
+An open-source 3D toolchain for coding agents. Your agent writes JavaScript; Kiln runs it, returns rendered views and structural checks, and keeps the source so the asset can be revised. MCP server, CLI and TypeScript SDK. **MIT.**
 
-Your agent writes JavaScript; Kiln runs it, returns rendered views and structural checks, and preserves the source for revision. Export a GLB and keep an editable asset rather than just its final mesh.
+**370+ GitHub stars, 50 forks, and 12,000+ npm downloads since October.** [Toonflow](https://github.com/HBAI-Ltd/Toonflow-app), a 24,000-star AI video app, installs Kiln as a pinned dependency for its 3D scene tools. A [Roblox skills repo](https://github.com/SyphoDev-yt/roblox-ai-skills) with 440+ stars includes it as a modeling route.
 
-I built the engine, MCP server, CLI, TypeScript SDK, saved-revision workflow, and workspace tooling. Local plugins support Claude Code and Codex, with setup for other supported coding agents. [Installation](https://github.com/instruktlabs/kiln/blob/main/docs/install.md) · [Gallery](https://kilnstudio.tools/gallery/) · [Interactive scenes](https://kilnstudio.tools/scenes/)
-
-A hosted beta relaunch is in progress, with general availability planned soon. I am working toward inclusion in the official Claude Code and Codex plugin libraries.
+[Install](https://github.com/instruktlabs/kiln/blob/main/docs/install.md) · [Gallery](https://kilnstudio.tools/gallery/) · [npm](https://www.npmjs.com/package/@instruktlabs/kiln)
 
 ### [construkt](https://github.com/instruktlabs/construkt)
 
-An **MIT-licensed MCP server that tells a coding agent where it is running**. Available on npm as **[`@instruktlabs/construkt`](https://www.npmjs.com/package/@instruktlabs/construkt)** under **Instrukt Labs**.
+One MCP call tells a coding agent which machine it is on, how busy it is, and what else it can reach. Tested on Windows, Linux and macOS. **MIT.** [npm](https://www.npmjs.com/package/@instruktlabs/construkt)
 
-One `orient` call returns the machine, how busy it is, the other machines and storage it can reach over ssh and rclone, who it works for and the local time, in the same shape in Claude Code, Codex, Cursor, OpenCode and other harnesses. Inside a container it reports the container's CPU and memory limits, not the host's, and it recognizes cloud-agent sandboxes.
+## Live services
 
-Built in TypeScript on the official MCP SDK as one dependency-free file for Node and Bun. It answers in about 0.2 s and is tested on Windows, Linux and macOS. [Install](https://github.com/instruktlabs/construkt#install-into-a-harness) · [What each harness showed](https://github.com/instruktlabs/construkt/blob/main/docs/harness-matrix.md)
+I build, run and support these myself, including accounts, rankings, multiplayer and player feedback.
 
-### [Sheepdog Sim](https://github.com/matthew-kissinger/sds)
+- **[Ski Sim](https://skisim.app/)** is a freestyle skiing game. **14,700+ users, 3,000+ hours played in under four weeks and 45,000+ completed online runs.** React Three Fiber, Cloudflare Workers and D1.
+- **[Sheepdog Sim](https://sheepdogsim.com/)** is an [open-source](https://github.com/matthew-kissinger/sds) herding game you can play solo or with friends. **34,000+ users across 160+ countries and territories.** TypeScript, React, Three.js.
 
-A browser game about guiding 25, 75 or 200 sheep into their pen. Play solo or invite friends for co-op or shared-flock competition with two to four players. Built with TypeScript, React and Three.js, with WebGPU and WebGL2 rendering. **AGPL-3.0-or-later.** [Play Sheepdog Sim](https://sheepdogsim.com/).
+<sub>Figures as of December 21, 2026. [How they are counted](https://instruktlabs.com/#game-activity).</sub>
 
-**22,600+ player profiles** and **3,900+ saved timed finishes** as of December 11, 2026. Since playtime tracking began in late November, the game has recorded **333+ hours of active play** and an estimated **6,800 runs that ended without a completion**.
+## Also
 
-### [Ski Sim](https://skisim.app/)
+- **[Three.js Field Grass](https://github.com/matthew-kissinger/threejs-field-grass)**: interactive grass for Three.js. MIT. [Examples](https://matthew-kissinger.github.io/threejs-field-grass/)
+- **[AgentCore skills](https://github.com/matthew-kissinger/agentcore-skills)** and **[Strands Agents skills](https://github.com/matthew-kissinger/strands-agents-skills)**: what I learned running production agents on AWS.
+- **[Sperm Whale Simulator](https://spermwhalesim.com/)**: in development for Steam. [Trailer](https://www.youtube.com/watch?v=2fR5iEitWqo)
 
-My browser skiing game has 12 trails, freestyle tricks and rails, online time and freestyle rankings, and multiplayer. Built with TypeScript, React Three Fiber, and Three.js, with Cloudflare Pages Functions and D1 for rankings.
+## What I work with
 
-**9,400+ player profiles** and **25,200+ accepted online runs** as of December 11, 2026. Since playtime tracking began in late November, the game has recorded **1,375+ hours of active play**, including practice and free skiing. Run-end reports captured **637+ hours across 61,600+ ticketed runs without a saved finish**.
-
-### [Three.js Field Grass](https://github.com/matthew-kissinger/threejs-field-grass)
-
-A reusable interactive grass system with deterministic placement, wind, and movement-responsive deformation. Plain Three.js API with an optional React Three Fiber adapter. **MIT-licensed source preview.** [Interactive examples](https://matthew-kissinger.github.io/threejs-field-grass/)
-
-## In development
-
-### [Sperm Whale Simulator](https://spermwhalesim.com/)
-
-I’m building a PC game in Godot, coming soon to Steam. Play through the life of a sperm whale. Swim with your pod, progress through growth phases, dive into the dark, and use echolocation to hunt squid and other creatures. [Watch the reveal trailer on YouTube](https://www.youtube.com/watch?v=2fR5iEitWqo) · [Midnight Zone browser film](https://spermwhalesim.com/midnight-zone/).
-
-### [Ocean Lab](https://matthew-kissinger.github.io/ocean-lab/)
-
-An interactive Three.js ocean and sky playground. Take the helm of a gaff-rigged sloop, change the sea state, and see how the boat responds.
-
-### [OBJEKT 62](https://objekt62.com/)
-
-My closed-source browser salvage game with single-player exploration and private co-op. Its multiplayer systems use server authority, prediction and reconciliation, persistence, and shared vehicle crews.
-
-## Work with me
-
-I build agent integrations, automation, backend services, internal tools, and interactive web applications. Python and TypeScript are my main languages; I use React, AWS, and the Strands Agents SDK, alongside Three.js and WebGPU for graphics work.
-
-Much of my professional code lives in company repositories. The projects above show how I approach systems, tools, and usable interfaces in my own work.
-
-For a role or project, reach me at **[matt@instruktlabs.com](mailto:matt@instruktlabs.com)**.
+Python · TypeScript · SQL · PostgreSQL · React · Next.js · FastAPI · Docker · AWS · Cloudflare Workers · MCP · OAuth/SSO · Salesforce
