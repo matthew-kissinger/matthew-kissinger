@@ -32,15 +32,12 @@ One MCP call tells a coding agent which machine it is on, how busy it is, and wh
 
 I build, run and support these myself, including accounts, rankings, multiplayer and player feedback.
 
-- **[Ski Sim](https://skisim.app/)** is a freestyle skiing game. **14,700+ users, 3,000+ hours played in under four weeks and 45,000+ completed online runs.** React Three Fiber, Cloudflare Workers and D1.
-- **[Sheepdog Sim](https://sheepdogsim.com/)** is an [open-source](https://github.com/matthew-kissinger/sds) herding game you can play solo or with friends. **34,000+ users across 160+ countries and territories.** TypeScript, React, Three.js.
-
-<sub>Figures as of December 21, 2026. [How they are counted](https://instruktlabs.com/#game-activity).</sub>
+- **[Ski Sim](https://skisim.app/)** is a freestyle skiing game. **15,000+ users and 200,000+ runs started, almost 50,000 of them finished.** React Three Fiber, Cloudflare Workers and D1.
+- **[Sheepdog Sim](https://sheepdogsim.com/)** is an [open-source](https://github.com/matthew-kissinger/sds) herding game you can play solo or with friends. **35,000+ users across 160+ countries and territories.** TypeScript, React, Three.js.
 
 ## Also
 
 - **[Three.js Field Grass](https://github.com/matthew-kissinger/threejs-field-grass)**: interactive grass for Three.js. MIT. [Examples](https://matthew-kissinger.github.io/threejs-field-grass/)
-- **[AgentCore skills](https://github.com/matthew-kissinger/agentcore-skills)** and **[Strands Agents skills](https://github.com/matthew-kissinger/strands-agents-skills)**: what I learned running production agents on AWS.
 - **[Sperm Whale Simulator](https://spermwhalesim.com/)**: in development for Steam. [Trailer](https://www.youtube.com/watch?v=2fR5iEitWqo)
 
 ## What I work with
