@@ -1,10 +1,10 @@
 # Matthew Kissinger
 
-I’m a software engineer focused on systems integration, AI agents and open-source developer tools. My projects help agents [work across machines with different resource limits](#construkt) and [build 3D assets from code](#greenware). I also [build and run multiplayer games](#games-i-run).
+I’m a software engineer and systems analyst. I like getting my hands on new technology early and seeing what holds up in production. I’ve been building with language models since 2022. My work spans AI platforms, open-source tools for developers and agents, and real-time 3D software.
 
-At Electrify America, I built an [internal AI platform](https://mkos.instruktlabs.com/work/studies/ea) and rebuilt the [partner developer portal](https://mkos.instruktlabs.com/work/studies/developer-portal).
+At Electrify America, I built an [internal AI platform](https://mkos.instruktlabs.com/work/studies/ea) and rebuilt the [partner developer portal](https://mkos.instruktlabs.com/work/studies/developer-portal). My support triage pipeline paired a case classifier with a custom harness for Strands agents. It gave them case-specific guidance and loaded tools from my MCP servers as needed, helping us work through the backlog and back up escalations with evidence.
 
-In my support triage pipeline, a classifier matched each case to a skill file. My custom harness gave Strands agents that guidance and the cleaned case data, then loaded tools from my MCP servers as needed. Their findings helped us work through the backlog and decide which cases to close, review or escalate.
+Earlier, I worked on proof of reserves as a Senior Blockchain Systems Analyst at Armanino and consulted on Medicare modernization at CGI Federal.
 
 **Open to remote roles and contract work** in support engineering, integrations, developer experience and agent experience.
 
