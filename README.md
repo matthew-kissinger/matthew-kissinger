@@ -1,8 +1,10 @@
 # Matthew Kissinger
 
-I make games and the open-source tools I use to build them. Right now I'm working on [Greenware](#greenware), a Python toolkit for 3D game assets.
+I’m a software engineer focused on systems integration, AI agents and open-source developer tools. My projects help agents [work across machines with different resource limits](#construkt) and [build 3D assets from code](#greenware). I also [build and run multiplayer games](#games-i-run).
 
-At Electrify America, I built an [internal AI platform](https://mkos.instruktlabs.com/work/studies/ea) and rebuilt the [partner developer portal](https://mkos.instruktlabs.com/work/studies/developer-portal). To help clear the support backlog, I wrote MCP servers and a triage pipeline that used a classifier to match cases to investigation guides.
+At Electrify America, I built an [internal AI platform](https://mkos.instruktlabs.com/work/studies/ea) and rebuilt the [partner developer portal](https://mkos.instruktlabs.com/work/studies/developer-portal).
+
+In my support triage pipeline, a classifier matched each case to a skill file. My custom harness gave Strands agents that guidance and the cleaned case data, then loaded tools from my MCP servers as needed. Their findings helped us work through the backlog and decide which cases to close, review or escalate.
 
 **Open to remote roles and contract work** in support engineering, integrations, developer experience and agent experience.
 
