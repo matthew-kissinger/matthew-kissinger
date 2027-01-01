@@ -2,7 +2,7 @@
 
 I’m a **support and integrations engineer** with a background in systems analysis. I trace production issues across APIs, data and code, then build tools that make the next investigation easier.
 
-I also build software independently through [Instrukt Labs](https://github.com/instruktlabs). I’ve been working with language models since 2022. My projects include open-source tools for developers and AI agents, real-time 3D software and multiplayer games.
+I also build software independently through [Instrukt Labs](https://github.com/instruktlabs). I’ve been working with language models since 2022. My projects include open-source tools for developers and AI agents, real-time 3D software and multiplayer games. [Join the Instrukt Labs Discord](https://instruktlabs.com/discord).
 
 At Electrify America, I built an [internal AI platform](https://mkos.instruktlabs.com/work/studies/ea) and rebuilt the [partner developer portal](https://mkos.instruktlabs.com/work/studies/developer-portal). My support triage pipeline paired a case classifier with a custom harness for Strands agents. It gave them case-specific guidance and loaded tools from my MCP servers as needed, helping us work through the backlog and back up escalations with evidence.
 
