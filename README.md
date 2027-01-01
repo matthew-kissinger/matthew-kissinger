@@ -36,7 +36,7 @@ One MCP call tells a coding agent which machine it is on, how busy it is, and wh
 
 ## Games I run
 
-I build, run and support these myself, including accounts, rankings, multiplayer and player feedback.
+I build, run and support these myself, including accounts, rankings, multiplayer and player feedback. See them all at [games.instruktlabs.com](https://games.instruktlabs.com/).
 
 - **[Ski Sim](https://skisim.app/)** is a freestyle skiing game. **15,000+ users and 200,000+ runs started, almost 50,000 of them finished.** React Three Fiber, Cloudflare Workers and D1.
 - **[Rough House: Kickboxing](https://roughhouse.app/)** is a fighting game with six fighters, a training lab and online fights. The fighters, arena and crowd are built with Greenware.
