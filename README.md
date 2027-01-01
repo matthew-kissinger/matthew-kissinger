@@ -26,7 +26,7 @@ Greenware is the successor to Kiln. It includes an MCP server, agent skills and 
 
 An open-source 3D toolchain for coding agents. Your agent writes JavaScript. Kiln runs it, returns rendered views and structural checks, and keeps the source so the asset can be revised. MCP server, CLI and TypeScript SDK. **MIT.**
 
-**370+ GitHub stars, 50 forks, and 12,000+ npm downloads since October.** [Toonflow](https://github.com/HBAI-Ltd/Toonflow-app), a 24,000-star AI video app, installs Kiln as a pinned dependency for its 3D scene tools. A [Roblox skills repo](https://github.com/SyphoDev-yt/roblox-ai-skills) with 440+ stars includes it as a modeling route.
+**380+ GitHub stars, 50 forks, and 12,900+ npm downloads since October.** [Toonflow](https://github.com/HBAI-Ltd/Toonflow-app), a 26,000-star AI video app, installs Kiln as a pinned dependency for its 3D scene tools. A [Roblox skills repo](https://github.com/SyphoDev-yt/roblox-ai-skills) with 600+ stars includes it as a modeling route.
 
 [Install](https://github.com/instruktlabs/kiln/blob/main/docs/install.md) · [Gallery](https://kilnstudio.tools/gallery/) · [npm](https://www.npmjs.com/package/@instruktlabs/kiln)
 
@@ -39,12 +39,16 @@ One MCP call tells a coding agent which machine it is on, how busy it is, and wh
 I build, run and support these myself, including accounts, rankings, multiplayer and player feedback.
 
 - **[Ski Sim](https://skisim.app/)** is a freestyle skiing game. **15,000+ users and 200,000+ runs started, almost 50,000 of them finished.** React Three Fiber, Cloudflare Workers and D1.
+- **[Rough House: Kickboxing](https://roughhouse.app/)** is a fighting game with six fighters, a training lab and online fights. The fighters, arena and crowd are built with Greenware.
 - **[Sheepdog Sim](https://sheepdogsim.com/)** is an [open-source](https://github.com/matthew-kissinger/sds) herding game you can play solo or with friends. **35,000+ users across 160+ countries and territories.** TypeScript, React, Three.js.
+- **[Plow Empire](https://www.roblox.com/games/118721943312255/Plow-Empire)** is a Roblox game for up to 12 players about digging out a snowed-in town.
 
 ## Other projects
 
 - **[Three.js Field Grass](https://github.com/matthew-kissinger/threejs-field-grass)** adds interactive grass to Three.js scenes. MIT. [Examples](https://matthew-kissinger.github.io/threejs-field-grass/)
+- **[Shed Builder](https://sheds.instruktlabs.com/)** and **[Home Designer](https://homes.instruktlabs.com/)** let people design a shed or a whole home in 3D and watch the price as they go. Made for dealers and builders.
 - **[Sperm Whale Simulator](https://spermwhalesim.com/)** is in development for Steam. [Trailer](https://www.youtube.com/watch?v=2fR5iEitWqo)
+- **[OBJEKT 62](https://instruktlabs.com/log/objekt-62-native/)** is being rebuilt as a native game for Steam.
 
 ## What I work with
 
